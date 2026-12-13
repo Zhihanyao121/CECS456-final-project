@@ -1,2 +1,18 @@
+# Dataset
 archive/
+
+# Python virtual environment
+.venv/
+
+# Trained model weights
+*.pth
+
+# PDF files
 *.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
